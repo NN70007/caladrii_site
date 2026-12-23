@@ -24,7 +24,7 @@
 
 /* ======================= Réglages ======================= */
 var CONFIG = {
-  VERSION: '2026-11-25a',
+  VERSION: '2026-12-23a',
   // Adresses qui reçoivent tous les droits au premier lancement de « installer ».
   ADMINS_INITIAUX: ['jb@niedercorn.com'],
   NOM_ADMIN_INITIAL: 'Jean-Baptiste Niedercorn',
@@ -41,7 +41,7 @@ var CONFIG = {
   ARTICLES_MAX: 1000,
   IMAGE_MAX_OCTETS: 6 * 1024 * 1024,
   // Formulaire de contact public
-  CONTACT_DEST: 'donnees@niderlabs.com',
+  CONTACT_DEST: 'donnees@nolvor.com',
   CONTACT_PAR_HEURE: 20,
   CONTACT_CHAMPS: { Specialite: 'specialite', LangueDictee: 'objet' }
 };
